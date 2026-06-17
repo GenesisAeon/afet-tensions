@@ -15,6 +15,7 @@
     "CREP",
     "UTAC",
     "GenesisAeon",
+    "P34",
     "beta hierarchy",
     "dark energy",
     "structure growth"
@@ -22,12 +23,16 @@
   "license": "MIT",
   "upload_type": "software",
   "access_right": "open",
+  "version": "1.0.0",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17472834",
       "relation": "isPartOf",
       "scheme": "doi"
     }
+  ],
+  "communities": [
+    { "identifier": "genesisaeon" }
   ],
   "notes": "GenesisAeon Package 34. Falsifikations-Zeitplan: DESI DR2 (2026), Euclid DR1 (2027), LIGO O5 (2028)."
 }

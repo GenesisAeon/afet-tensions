@@ -144,3 +144,24 @@ data/
 | P35 | phaethon-chimera | Asteroid-Dynamik |
 
 Referenz: [10.5281/zenodo.17472834](https://doi.org/10.5281/zenodo.17472834) · Johann Römer, MOR Research Collective · 2025/2026
+
+---
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17472834.svg)](https://doi.org/10.5281/zenodo.17472834)
+
+This package is archived on Zenodo as GenesisAeon Package 34. A version-specific DOI will be
+assigned automatically on each new GitHub Release once Zenodo–GitHub integration is enabled for
+this repository.
+
+```bibtex
+@software{romer_afet_tensions,
+  author       = {Römer, Johann},
+  title        = {afet-tensions: AFET β-Hierarchie → Kosmologische Spannungen (Hubble, S₈)},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.17472834},
+  url          = {https://doi.org/10.5281/zenodo.17472834}
+}
+```
