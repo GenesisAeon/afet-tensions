@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "afet-tensions"
+version: "1.0.0"
+date-released: "2026-06-18"
+authors:
+  - family-names: Römer
+    given-names: Johann
+    email: joberoemer@gmail.com
+repository-code: "https://github.com/GenesisAeon/afet-tensions"
+license: MIT
+abstract: "AFET β-Hierarchie → Kosmologische Spannungen (Hubble-Tension, S₈) — GenesisAeon Package 34"
+keywords:
+  - GenesisAeon
+  - UTAC
+  - CREP
+  - open-science
+  - cosmology
+  - hubble-tension
+  - s8-tension
+  - afet
