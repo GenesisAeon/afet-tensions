@@ -19,7 +19,7 @@ class AFETTensions:
     PACKAGE_ID = 34
     DOMAIN = "cosmology"
     SCALE = "cosmological"
-    ZENODO = "10.5281/zenodo.17472834"
+    ZENODO = "10.5281/zenodo.20746885"
 
     def __init__(self, z_range: tuple[float, float] = (0, 10)) -> None:
         self.z_range = z_range

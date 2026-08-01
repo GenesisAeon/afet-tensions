@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/GenesisAeon/afet-tensions/actions/workflows/ci.yml/badge.svg)](https://github.com/GenesisAeon/afet-tensions/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org)
-[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17472834-blue)](https://doi.org/10.5281/zenodo.17472834)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20746885-blue)](https://doi.org/10.5281/zenodo.20746885)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Falsifizierbare Erklärung der **Hubble-Tension** (H₀ = 67.4 vs. 73.0 km/s/Mpc) und der **S₈-Diskrepanz** durch die AFET β-Hierarchie. Vorhersagen für LIGO O5, Euclid DR1 und DESI DR2.
@@ -143,13 +143,13 @@ data/
 | **P34** | **afet-tensions** | **Hubble + S₈** |
 | P35 | phaethon-chimera | Asteroid-Dynamik |
 
-Referenz: [10.5281/zenodo.17472834](https://doi.org/10.5281/zenodo.17472834) · Johann Römer, MOR Research Collective · 2025/2026
+Referenz: [10.5281/zenodo.20746885](https://doi.org/10.5281/zenodo.20746885) · Johann Römer, MOR Research Collective · 2025/2026
 
 ---
 
 ## Citation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17472834.svg)](https://doi.org/10.5281/zenodo.17472834)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20746885.svg)](https://doi.org/10.5281/zenodo.20746885)
 
 This package is archived on Zenodo as GenesisAeon Package 34. A version-specific DOI will be
 assigned automatically on each new GitHub Release once Zenodo–GitHub integration is enabled for
@@ -161,7 +161,7 @@ this repository.
   title        = {afet-tensions: AFET β-Hierarchie → Kosmologische Spannungen (Hubble, S₈)},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.17472834},
-  url          = {https://doi.org/10.5281/zenodo.17472834}
+  doi          = {10.5281/zenodo.20746885},
+  url          = {https://doi.org/10.5281/zenodo.20746885}
 }
 ```
