@@ -8,7 +8,14 @@ from .constants import GAMMA_DOMAIN, S8_CMB
 
 
 class CREPRedshiftEvolution:
-    def __init__(self, kappa: float = 0.000708, gamma_cmb: float = GAMMA_DOMAIN) -> None:
+    def __init__(
+        self,
+        # kappa: independently fit vs 3 weak-lensing S8 surveys (KiDS-1000,
+        # DES Y3, HSC); Planck excluded as z=1100 anchor. chi2/dof ~= 0.17.
+        # Reproducible via scripts/fit_gamma_domain_and_kappa.py.
+        kappa: float = 0.00042269029427273555,
+        gamma_cmb: float = GAMMA_DOMAIN,
+    ) -> None:
         self.kappa = kappa
         self.gamma_cmb = gamma_cmb
         self._solve()

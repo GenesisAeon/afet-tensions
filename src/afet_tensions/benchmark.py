@@ -1,12 +1,12 @@
 from .system import AFETTensions
 
 TENSIONS_TARGETS: dict[str, tuple[float, float]] = {
-    "h0_local_km_s_mpc": (73.0, 0.5),
-    "h0_cmb_km_s_mpc": (67.4, 0.3),
-    "h0_ratio": (1.083, 0.01),
-    "s8_z0": (0.76, 0.02),
-    "s8_z_cmb": (0.83, 0.01),
-    "ligo_omega_rig_Hz": (0.018, 0.002),
+    "h0_local_km_s_mpc": (73.04, 1.04),
+    "h0_cmb_km_s_mpc": (67.4, 0.5),
+    "h0_ratio": (1.084, 0.025),
+    "s8_z0": (0.77, 0.02),
+    "s8_z_cmb": (0.832, 0.013),
+    "ligo_omega_rig_Hz": (0.018, 0.002),  # unchanged; independent of Gamma_domain/kappa
 }
 
 

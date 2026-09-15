@@ -72,10 +72,10 @@ from afet_tensions import AFETTensions, BetaHierarchyModel, CREPRedshiftEvolutio
 system = AFETTensions()
 results = system.run_cycle()
 
-print(f"H₀_local = {results['h0_local']:.2f} km/s/Mpc")  # ≈ 73.0
-print(f"H₀_CMB   = {results['h0_cmb']:.2f} km/s/Mpc")    # ≈ 67.4
-print(f"H₀-Ratio = {results['h0_ratio']:.4f}")             # ≈ 1.083
-print(f"S₈(z=0)  = {results['s8_z0']:.3f}")               # ≈ 0.759
+print(f"H₀_local = {results['h0_local']:.2f} km/s/Mpc")  # ≈ 72.4
+print(f"H₀_CMB   = {results['h0_cmb']:.2f} km/s/Mpc")    # ≈ 67.5
+print(f"H₀-Ratio = {results['h0_ratio']:.4f}")             # ≈ 1.073
+print(f"S₈(z=0)  = {results['s8_z0']:.3f}")               # ≈ 0.770
 print(f"ω_RIG    = {results['omega_rig_hz']:.4f} Hz")      # ≈ 0.019
 
 # β-Hierarchie direkt
@@ -93,12 +93,29 @@ print(crep.s8_at_z(0.5))             # S₈ bei z=0.5
 
 | Größe | Soll | Toleranz |
 |---|---|---|
-| H₀_local | 73.0 km/s/Mpc | ±0.5 |
-| H₀_CMB | 67.4 km/s/Mpc | ±0.3 |
-| H₀-Ratio | 1.083 | ±0.01 |
-| S₈(z=0) | 0.76 | ±0.02 |
-| S₈(z=CMB) | 0.83 | ±0.01 |
+| H₀_local | 73.04 km/s/Mpc | ±1.04 |
+| H₀_CMB | 67.4 km/s/Mpc | ±0.5 |
+| H₀-Ratio | 1.084 | ±0.025 |
+| S₈(z=0) | 0.77 | ±0.02 |
+| S₈(z=CMB) | 0.832 | ±0.013 |
 | ω_RIG | 0.018 Hz | ±0.002 |
+
+
+## Kalibrierung
+
+GAMMA_DOMAIN und kappa (CREP-S₈-Evolutionsrate) sind unabhängig aus den gebündelten
+Realdaten gefittet — nicht mehr zirkulär aus dem Ziel-H₀-Verhältnis gelöst:
+
+- **GAMMA_DOMAIN**: gewichtete Kleinste-Quadrate-Regression über die 5 H₀-Messungen in
+  data/hubble_tension_data.yaml (χ²/dof ≈ 1.40).
+- **kappa**: Fit gegen die 3 Weak-Lensing-S₈-Surveys in data/s8_measurements.yaml
+  (KiDS-1000, DES Y3, HSC; Planck als z=1100-Anker ausgeschlossen; χ²/dof ≈ 0.17).
+
+Reproduktion / Refit bei Daten-Updates:
+
+```bash
+python scripts/fit_gamma_domain_and_kappa.py
+```
 
 ## Falsifikations-Zeitplan
 
