@@ -1,6 +1,6 @@
 [project]
 name = "afet-tensions"
-version = "1.0.1"
+version = "1.0.2"
 description = "AFET β-Hierarchie → Kosmologische Spannungen (Hubble-Tension, S₈) — GenesisAeon Package 34"
 readme = "README.md"
 license = { text = "MIT" }
